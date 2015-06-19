@@ -30,9 +30,7 @@ More description of this in Analysis.
 
 ## Why choosing Euclid's algorithm?
 
-Euclid's algorithm is fastest of described algorithms as it can skip parts, where others have to work, like dividing multiple times by the same number.
-
-Also Euclid's algorithm is the easiest to understand for human mind (my subjective opinion), so there is less possible fault in code. There are less steps and it is straight forward algorithm.
+Euclid's algorithm has the best asymptotic performance (as well as Binary GCD), has less steps and is simplest of the 3 listed. 
 
 ***
 
