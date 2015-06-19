@@ -26,25 +26,7 @@ There are a lot of algorithms to find the gcd, there is a list of most notable a
 * Euclid algorithm
 * Binary method
 
-There is description of these algorithms.
-
-#### Prime number factorization
-
-This algorithm finds the greatest common divisor by dividing each of the variables to number 1 using prime numbers. Prime numbers are numbers that are divisible by only 2 numbers, by 1 and itself. 
-
-This algorithm can be done by creating list of prime numbers that divide each variable and then compared to each other, or trying to divide as much the numbers as possible from least prime number iterating until the numbers are equal to one.
- 
-#### Euclid's algorithm
-
-This algorithm uses the fact, that remainder of the division of two numbers is the same number, in respect to modulo. 
-
-This algorithm is done by iterating of division of 2 variables, where is variable x and y, which are given, and after first step there is r = x%y, then x is set to be y and y to be r. As soon as r is equal zero the newly set x is the gcd and y is 0.
-
-#### Binary method
-
-This algorithm works with 3 variables. It has the x and y and variable d. Variable d is set to be zero at the start of algorithm as it counts the number of divisions by 2 of both variables, x and y, at once. 
-
-If both variables x and y are the same, it accepts x as the result. If both variables x and y are even, then algorithm divides both by 2 and adds 1 to d. If one is divisible by 2 and second is not, than the one is divided by 2, but it skips the part of adding 1 to d. If both variables are odd, algorithm again compares if they are same. If they are not the same the algorithm uses the same fact as Euclid's algorithm. The algorithm subtracts the smaller variable from the greater variable.
+More description of this in Analysis.
 
 ## Why choosing Euclid's algorithm?
 
